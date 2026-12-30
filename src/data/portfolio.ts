@@ -15,14 +15,10 @@ import {
   Mail,
   Medal,
   User,
+  type LucideProps,
 } from "lucide-react";
 
-export type IconComponent = ComponentType<{
-  size?: number;
-  strokeWidth?: number;
-  className?: string;
-  "aria-hidden"?: boolean | "true";
-}>;
+export type IconComponent = ComponentType<Pick<LucideProps, "size" | "strokeWidth" | "className" | "aria-hidden">>;
 
 export const XLogo: IconComponent = ({ size = 24, className, "aria-hidden": ariaHidden = true }) =>
   createElement(
